@@ -51,7 +51,7 @@ Chuancheng Shi†, **Shangze Li†**, Wenjun Lu†, Wenhua Wu, Cong Wang, Zifeng
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI</div><img src='images/Tracerouter++.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport]
+[TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport](https://arxiv.org/pdf/2611.04878)
 
 Chuancheng Shi†, **Shangze Li†**, Wenhua Wu, Hengzhi Chen, Fei Shen, Li Zhuo, Zhiyong Wang, Tat-Seng Chua
 </div>
