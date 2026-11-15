@@ -75,4 +75,4 @@ Shaotian Li, **Shangze Li**, Chuancheng Shi, Wenhua Wu, Yanqiu Wu, Xiaohan Yu, F
 - *2021.09 - 2025.06*, Undergraduate Student, HENAN UNIVERSITY
 
 # 💻 Research Experience
-2026 - Present Intern, NExT++ Research Center, National University of Singapore 
+Research Intern | NExT++ Research Center, National University of Singapore (NUS) | 2026 – Present
