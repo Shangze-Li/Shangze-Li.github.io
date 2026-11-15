@@ -73,3 +73,6 @@ Shaotian Li, **Shangze Li**, Chuancheng Shi, Wenhua Wu, Yanqiu Wu, Xiaohan Yu, F
 # 📖 Education
 - *2025.09 - 2028.06 (now)*, M.S. Student,NANJING UNIVERSITY OF SCIENCE AND TECHNOLOGY
 - *2021.09 - 2025.06*, Undergraduate Student, HENAN UNIVERSITY
+
+# 💻 Research Experience
+2026 - Present,Intern     NExT++ Research Center, National University of Singapore 
