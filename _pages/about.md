@@ -29,6 +29,15 @@ My work has appeared as preprints on arXiv.
 
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI</div><img src='images/Moving.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Moving the Safety Barrier: Dynamic Routing Adaptive Alignment Against White-Box Attacks](https://arxiv.org/pdf/2608.02674)
+
+**Shangze Li†**,Chuancheng Shi†, Simiao Xie, Lingzhi He, Cheng Ji, Zifeng Cheng, Fei Shen, Chao Wu, Tat-Seng Chua
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 Highlight</div><img src='images/cvpr.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
